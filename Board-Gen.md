@@ -1,4 +1,5 @@
-Velocity distn:
+## Velocity distn
+
 0.25 still + 0.75 * 
 ![image](https://github.com/ssnl/python-billiards/assets/5674597/203247ca-9961-4771-afdd-112c8a150c81)
 
@@ -9,7 +10,7 @@ vel_mag = np.minimum(vel_mag, 3.25)
 vel_mag = 0.8 * vel_mag + np.random.rand(1000) * 3.25 * 0.2
 ```
 
-#balls distn:
+## #balls distn
 ![image](https://github.com/ssnl/python-billiards/assets/5674597/59b8fae4-0974-4084-b7b5-59b0d680f0cb)
 ```py
 import matplotlib.pyplot as plt
